@@ -1,0 +1,6 @@
+{
+  "name": "Employee Attrition",
+  "description": "A Machine Learning project for predicting employee attrition using Decision Tree Learning on the IBM HR Analytics dataset.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
